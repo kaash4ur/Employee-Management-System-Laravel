@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="70" viewBox="0 0 340 70">
+
+    <defs>
+        <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#2563EB"/>
+            <stop offset="100%" stop-color="#1D4ED8"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Icon -->
+    <rect x="5" y="5" rx="12" ry="12" width="60" height="60" fill="url(#grad)"/>
+
+    <text x="35" y="32"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="20"
+          font-weight="bold"
+          fill="white"
+          text-anchor="middle">
+        EMS
+    </text>
+
+    <text x="35" y="53"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16"
+          font-weight="bold"
+          fill="white"
+          text-anchor="middle">
+        PRO
+    </text>
+
+    <!-- Title -->
+    <text x="82" y="34"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="28"
+          font-weight="700"
+          fill="#111827">
+        EMS
+    </text>
+
+    <text x="150" y="34"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="28"
+          font-weight="700"
+          fill="#2563EB">
+        PRO
+    </text>
+
+    <!-- Subtitle -->
+    <text x="82" y="55"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="11"
+          fill="#6B7280">
+        EMPLOYEE MANAGEMENT SYSTEM
+    </text>
+
+</svg>

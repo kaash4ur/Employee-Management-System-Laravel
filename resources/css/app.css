@@ -1,3 +1,38 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* ==========================================
+   EMS Pro Pagination
+========================================== */
+
+.pagination {
+    margin-bottom: 0;
+}
+
+.pagination .page-link {
+    color: #2563EB;
+    border-radius: 8px !important;
+    margin: 0 3px;
+    border: 1px solid #dee2e6;
+    padding: 8px 14px;
+    font-weight: 600;
+    transition: all .2s ease;
+}
+
+.pagination .page-link:hover {
+    background: #2563EB;
+    color: #fff;
+    border-color: #2563EB;
+}
+
+.pagination .page-item.active .page-link {
+    background: #2563EB;
+    border-color: #2563EB;
+    color: white;
+}
+
+.pagination .page-item.disabled .page-link {
+    color: #999;
+    background: #f8f9fa;
+}
