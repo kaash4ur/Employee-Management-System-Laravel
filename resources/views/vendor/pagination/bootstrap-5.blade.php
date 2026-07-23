@@ -26,27 +26,24 @@
             </ul>
         </div>
 
-        <div class="d-none flex-sm-fill d-sm-flex align-items-sm-center justify-content-sm-between">
-            <div class="small text-muted">
-                {!! __('Showing') !!}
-                <span class="fw-semibold">{{ $paginator->firstItem() }}</span>
-                {!! __('to') !!}
-                <span class="fw-semibold">{{ $paginator->lastItem() }}</span>
-                {!! __('of') !!}
-                <span class="fw-semibold">{{ $paginator->total() }}</span>
-                {!! __('results') !!}
-            </div>
+        
 
             <div>
                 <ul class="pagination">
                     {{-- Previous Page Link --}}
                     @if ($paginator->onFirstPage())
                         <li class="page-item disabled" aria-disabled="true" aria-label="@lang('pagination.previous')">
-                            <span class="page-link" aria-hidden="true">&lsaquo;</span>
+                            <span class="page-link">
+    ← Previous
+</span>
                         </li>
                     @else
                         <li class="page-item">
-                            <a class="page-link" href="{{ $paginator->previousPageUrl() }}" rel="prev" aria-label="@lang('pagination.previous')">&lsaquo;</a>
+                            <a class="page-link fw-semibold"
+   href="{{ $paginator->previousPageUrl() }}"
+   rel="prev">
+    ← Previous
+</a>
                         </li>
                     @endif
 
@@ -72,11 +69,17 @@
                     {{-- Next Page Link --}}
                     @if ($paginator->hasMorePages())
                         <li class="page-item">
-                            <a class="page-link" href="{{ $paginator->nextPageUrl() }}" rel="next" aria-label="@lang('pagination.next')">&rsaquo;</a>
+                            <a class="page-link fw-semibold"
+   href="{{ $paginator->nextPageUrl() }}"
+   rel="next">
+    Next →
+</a>
                         </li>
                     @else
                         <li class="page-item disabled" aria-disabled="true" aria-label="@lang('pagination.next')">
-                            <span class="page-link" aria-hidden="true">&rsaquo;</span>
+                            <span class="page-link">
+    Next →
+</span>
                         </li>
                     @endif
                 </ul>

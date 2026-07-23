@@ -139,8 +139,22 @@
 
         </table>
 
-        <div class="mt-3 d-flex justify-content-center">
-    {{ $departments->links('pagination::bootstrap-5') }}
+        <div class="mt-4">
+
+    <div class="text-center text-muted small mb-4">
+       Showing
+<strong>{{ $departments->firstItem() }}</strong>
+–
+<strong>{{ $departments->lastItem() }}</strong>
+of
+<strong>{{ $departments->total() }}</strong>
+Departments
+    </div>
+
+    <div class="d-flex justify-content-center">
+        {{ $departments->links('pagination::bootstrap-5') }}
+    </div>
+
 </div>
 
     </div>
