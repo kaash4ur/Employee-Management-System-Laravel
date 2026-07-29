@@ -1,58 +1,326 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# EMS Pro - Employee Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+> A modern Employee Management System built with Laravel 13, PHP, MySQL, Bootstrap 5, and AdminLTE.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 📖 Project Overview
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+EMS Pro is a web-based Employee Management System (EMS) developed as an MCA academic project.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+The system helps organizations manage:
 
-## Learning Laravel
+- Employees
+- Departments
+- Attendance
+- User Accounts
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+The project follows the MVC (Model-View-Controller) architecture and provides authentication, CRUD operations, search, pagination, validation, and a responsive dashboard.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+## ✨ Features
 
-## Agentic Development
+- Secure Login Authentication
+- Dashboard with Live Statistics
+- Department Management
+- Employee Management
+- Attendance Management
+- Search Functionality
+- Pagination
+- SweetAlert Notifications
+- Responsive AdminLTE Dashboard
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+---
 
-```bash
-composer require laravel/boost --dev
+## 🛠 Technology Stack
 
-php artisan boost:install
+### Frontend
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript
+- Blade Templates
+- AdminLTE
+
+### Backend
+- Laravel 13
+- PHP 8
+
+### Database
+- MySQL
+
+### Development Tools
+- Visual Studio Code
+- Composer
+- Git
+- GitHub
+- XAMPP
+
+---
+
+# 📂 Project Modules
+
+## 🔐 Authentication
+- Secure Login
+- Logout
+- Remember Me
+- Password Reset
+
+## 📊 Dashboard
+- Welcome Panel
+- Live Clock
+- Employee Statistics
+- Department Statistics
+- Attendance Summary
+
+## 🏢 Department Management
+- Add Department
+- Edit Department
+- Delete Department
+- Search Department
+- Pagination
+
+## 👨‍💼 Employee Management
+- Add Employee
+- Edit Employee
+- Delete Employee
+- Employee Profile
+- Employee Photo Upload
+- Search Employee
+- Pagination
+
+## 📅 Attendance Management
+- Mark Attendance
+- View Attendance Records
+- Search Attendance
+- Present/Absent Statistics
+
+## 👤 User Profile
+- View Profile
+- Update Profile
+- Change Password
+
+---
+
+# 📁 Project Structure
+
+```
+employee-management-system/
+│
+├── app/
+│   ├── Http/
+│   ├── Models/
+│   ├── Providers/
+│
+├── bootstrap/
+├── config/
+├── database/
+│   ├── migrations/
+│   ├── seeders/
+│
+├── public/
+│   ├── images/
+│   └── css/
+│
+├── resources/
+│   ├── views/
+│   ├── css/
+│   └── js/
+│
+├── routes/
+├── storage/
+├── tests/
+├── vendor/
+│
+├── .env
+├── artisan
+├── composer.json
+├── package.json
+└── README.md
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+---
 
-## Contributing
+# 💻 System Requirements
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Software | Version |
+|----------|----------|
+| PHP | 8.2 or Higher |
+| Laravel | 13 |
+| MySQL | 8.x |
+| Composer | Latest |
+| Node.js | Latest |
+| npm | Latest |
+| XAMPP | Latest |
+| Visual Studio Code | Latest |
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+# ⚙️ Installation Guide
 
-## Security Vulnerabilities
+## 1. Clone the Repository
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```bash
+git clone https://github.com/yourusername/employee-management-system.git
+```
 
-## License
+## 2. Open Project
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```bash
+cd employee-management-system
+```
+
+## 3. Install PHP Dependencies
+
+```bash
+composer install
+```
+
+## 4. Install Node Packages
+
+```bash
+npm install
+```
+
+## 5. Create Environment File
+
+```bash
+copy .env.example .env
+```
+
+## 6. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+## 7. Configure Database
+
+Update your `.env` file:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=employee_management_system
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+## 8. Run Database Migration
+
+```bash
+php artisan migrate
+```
+
+## 9. Run Frontend Assets
+
+```bash
+npm run dev
+```
+
+## 10. Start Laravel Server
+
+```bash
+php artisan serve
+```
+
+Open your browser and visit:
+
+```
+http://127.0.0.1:8000
+```
+
+---
+
+# 🗄️ Database
+
+**Database Name**
+
+```text
+employee_management_system
+```
+
+## Main Tables
+
+| Table Name | Description |
+|------------|-------------|
+| users | Stores login information |
+| departments | Stores department details |
+| employees | Stores employee information |
+| attendances | Stores employee attendance records |
+| password_reset_tokens | Password reset requests |
+| personal_access_tokens | API authentication tokens |
+
+
+---
+
+# 🔑 Default Login Credentials
+
+| Role | Email | Password |
+|------|-------|----------|
+| Admin | admin@example.com | Your Admin Password |
+
+> **Note:** Replace these credentials with your actual admin account before publishing the project.
+
+---
+
+# 📸 Application Screenshots
+
+The following screenshots demonstrate the major modules of the system.
+
+- Login Page
+- Dashboard
+- Department Management
+- Employee Management
+- Attendance Management
+- User Profile
+
+> Add screenshots here after uploading them to the repository.
+
+---
+
+# 🚀 Future Enhancements
+
+The following features can be added in future versions:
+
+- Leave Management System
+- Payroll Management
+- Email Notifications
+- PDF Report Generation
+- Excel Export
+- Employee Performance Tracking
+- Multi-Branch Support
+- Role-Based Permissions
+- Mobile Responsive Improvements
+
+---
+
+# 👨‍💻 Author
+
+**Kashif Akhter**
+
+**Course:** Master of Computer Applications (MCA)
+
+**College:** RVS College of Engineering & Technology
+
+**Project:** EMS Pro – Employee Management System
+
+### Connect with Me
+
+- GitHub: https://github.com/kaash4ur/Employee-Management-System-Laravel
+- LinkedIn: www.linkedin.com/in/kashif-akhter-b75257299
+
+---
+
+# 📄 License
+
+This project is developed for educational and learning purposes as part of an MCA academic project.
+
+You are free to use, modify, and learn from this project for non-commercial educational purposes.
+
+© 2026 Kashif Akhter. All Rights Reserved.
+
+
+
