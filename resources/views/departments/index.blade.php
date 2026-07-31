@@ -54,7 +54,7 @@
 
                 <tr>
 
-                    <th>ID</th>
+                 
 
                     <th>Department Name</th>
 
@@ -74,7 +74,7 @@
 
                     <tr>
 
-                        <td>{{ $department->id }}</td>
+                        
 
                         <td>{{ $department->department_name }}</td>
 
@@ -125,7 +125,7 @@
 
                     <tr>
 
-                        <td colspan="5" class="text-center">
+                        <td colspan="4" class="text-center">
 
                             No Departments Found
 
