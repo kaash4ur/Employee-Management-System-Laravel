@@ -25,7 +25,7 @@ RUN apt-get update && apt-get install -y \
     libxml2-dev \
     curl \
     && docker-php-ext-configure gd --with-freetype --with-jpeg \
-    && docker-php-ext-install pdo_mysql mbstring zip gd
+    && docker-php-ext-install pdo_mysql pdo_sqlite mbstring zip gd
 
 RUN a2enmod rewrite
 
@@ -45,9 +45,21 @@ RUN composer install \
 
 RUN cp .env.example .env
 
-RUN chown -R www-data:www-data storage bootstrap/cache
+RUN touch database/database.sqlite
 
-RUN chmod -R 775 storage bootstrap/cache
+RUN php artisan key:generate --force
+
+RUN php artisan migrate --force || true
+
+RUN php artisan storage:link || true
+
+RUN php artisan config:clear || true
+
+RUN php artisan cache:clear || true
+
+RUN chown -R www-data:www-data storage bootstrap/cache database
+
+RUN chmod -R 775 storage bootstrap/cache database
 
 RUN sed -ri -e 's!/var/www/html!/var/www/html/public!g' /etc/apache2/sites-available/*.conf
 
