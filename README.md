@@ -1,8 +1,20 @@
 # EMS Pro - Employee Management System
 
+![Laravel](https://img.shields.io/badge/Laravel-13-red)
+![PHP](https://img.shields.io/badge/PHP-8-blue)
+![MySQL](https://img.shields.io/badge/MySQL-8-orange)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-purple)
+![License](https://img.shields.io/badge/License-Educational-green)
+
 > A modern Employee Management System built with Laravel 13, PHP, MySQL, Bootstrap 5, and AdminLTE.
 
 ---
+
+## 🚀 Project Status
+
+✅ Completed
+
+This project was developed as an MCA Major Project using Laravel 13.
 
 ## 📖 Project Overview
 
@@ -32,6 +44,16 @@ The project follows the MVC (Model-View-Controller) architecture and provides au
 - Responsive AdminLTE Dashboard
 
 ---
+
+## Highlights
+
+- Authentication
+- CRUD Operations
+- Search & Pagination
+- Attendance Tracking
+- Admin Dashboard
+- Responsive Design
+- MVC Architecture
 
 ## 🛠 Technology Stack
 
@@ -162,7 +184,7 @@ employee-management-system/
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/employee-management-system.git
+git clone https://github.com/kaash4ur/Employee-Management-System-Laravel.git
 ```
 
 ## 2. Open Project
@@ -268,16 +290,81 @@ employee_management_system
 
 # 📸 Application Screenshots
 
-The following screenshots demonstrate the major modules of the system.
+## Login Page
 
-- Login Page
-- Dashboard
-- Department Management
-- Employee Management
-- Attendance Management
-- User Profile
+![Login](screenshots/login-page.png)
 
-> Add screenshots here after uploading them to the repository.
+---
+
+## Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+## Employee Management
+
+![Employees](screenshots/employee-list.png)
+
+---
+
+## Add Employee
+
+![Add Employee](screenshots/add-employee.png)
+
+---
+
+## Department Management
+
+![Departments](screenshots/department-list.png)
+
+---
+
+## Add Department
+
+![Add Department](screenshots/add-department.png)
+
+---
+
+## Attendance Management
+
+![Attendance](screenshots/attendance-list.png)
+
+---
+
+## Employee Search
+
+![Search](screenshots/search.png)
+
+---
+
+## Delete Confirmation
+
+![Delete](screenshots/delete-confirmation.png)
+
+---
+
+## User Profile
+
+![Profile](screenshots/profile-page.png)
+
+---
+
+## Database Tables
+
+![Database](screenshots/database-tables.png)
+
+---
+
+## Employees Table
+
+![Employees DB](screenshots/employees-database.png)
+
+---
+
+## Attendance Table
+
+![Attendance DB](screenshots/attendance-database.png)
 
 ---
 
