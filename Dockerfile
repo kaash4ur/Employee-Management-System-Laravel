@@ -52,6 +52,18 @@ RUN mkdir -p bootstrap/cache
 
 RUN touch database/database.sqlite
 
+RUN php artisan key:generate --force
+
+RUN php artisan migrate --force
+
+RUN php artisan db:seed --force
+
+RUN php artisan storage:link || true
+
+RUN php artisan config:clear
+
+RUN php artisan cache:clear
+
 RUN chown -R www-data:www-data storage bootstrap/cache database
 RUN chmod -R 775 storage bootstrap/cache database
 
