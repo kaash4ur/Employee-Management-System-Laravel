@@ -45,22 +45,14 @@ RUN composer install \
     --no-interaction \
     --no-scripts
 
-RUN cp .env.example .env
+RUN mkdir -p storage/framework/cache
+RUN mkdir -p storage/framework/sessions
+RUN mkdir -p storage/framework/views
+RUN mkdir -p bootstrap/cache
 
 RUN touch database/database.sqlite
 
-RUN php artisan key:generate --force
-
-RUN php artisan migrate --force
-
-RUN php artisan storage:link || true
-
-RUN php artisan config:clear || true
-
-RUN php artisan cache:clear || true
-
 RUN chown -R www-data:www-data storage bootstrap/cache database
-
 RUN chmod -R 775 storage bootstrap/cache database
 
 RUN sed -ri -e 's!/var/www/html!/var/www/html/public!g' /etc/apache2/sites-available/*.conf
