@@ -54,7 +54,10 @@ RUN mkdir -p bootstrap/cache
 
 RUN touch database/database.sqlite
 
-RUN php artisan key:generate --force
+RUN ls -la && \
+    ls -la .env* && \
+    php -v && \
+    php artisan about
 
 RUN php artisan migrate --force
 
