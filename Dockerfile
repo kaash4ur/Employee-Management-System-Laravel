@@ -37,7 +37,13 @@ COPY . .
 
 COPY --from=frontend /app/public/build ./public/build
 
-RUN composer install --no-dev --optimize-autoloader
+RUN composer install \
+    --no-dev \
+    --optimize-autoloader \
+    --no-interaction \
+    --no-scripts
+
+RUN cp .env.example .env
 
 RUN chown -R www-data:www-data storage bootstrap/cache
 
